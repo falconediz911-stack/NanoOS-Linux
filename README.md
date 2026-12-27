@@ -6,13 +6,47 @@
 
 ---
 
+## What is NanoOS?
+
+NanoOS is a Linux operating system built on Arch Linux. Arch gives you the newest software and a rolling update model; NanoOS adds everything that normally takes hours of setup, already done for you:
+
+- **Its own kernels**, tuned for low latency and built for your CPU, with the installer picking the right one.
+- **Gaming out of the box**: Steam, Proton, Gamescope and Game Mode come installed.
+- **The NanoOS apps**, written in Rust: Welcome, Control Center, Kernel Manager and Game Mode.
+- **Its own package repo, NanoRepo**, where every package is signed.
+- **Secure Boot and disk encryption** that work from the installer, with no extra setup.
+
+You install it from a live USB with a graphical installer, then keep it current with one `pacman -Syu`.
+
 ## Editions
 
-| Edition | Version | For |
-|---|---|---|
-| **NanoOS Gaming** | 2.0 | The full desktop for playing and everyday use. KDE Plasma by default with 7 other desktops, Steam, Proton, Gamescope, Game Mode, the NanoOS kernels and the NanoOS apps. |
-| **NanoOS Basic** | 1.0 | A clean desktop without the gaming stack, for work and older machines. Same base and signed updates, its own NanoOS Fluffy kernel, a lighter install. |
-| **NanoOS Handheld** | 1.0 RC | For gaming handhelds (ROG Ally, Legion Go, Steam Deck, MSI Claw and more). Starts straight into Steam Gaming Mode with the desktop one tap away, kernels built for handheld CPUs, and a snapshot before every update with one-click rollback. |
+NanoOS comes in three editions. They share the same base, NanoRepo and signed updates; what changes is what's on top.
+
+### NanoOS Gaming (2.0)
+
+The main edition: the full desktop for playing and everyday use.
+
+- KDE Plasma by default, with 7 other desktops to choose from
+- Steam, Proton, Gamescope and Game Mode installed
+- The NanoOS gaming kernels and all the NanoOS apps
+- NVIDIA or AMD drivers set up by the installer
+
+### NanoOS Basic (1.0)
+
+A clean desktop without the gaming stack, for work and older machines.
+
+- Same base and signed updates as Gaming
+- Its own kernel, NanoOS Fluffy
+- A lighter install
+
+### NanoOS Handheld (1.0 release candidate)
+
+For gaming handhelds like the ROG Ally, Legion Go, Steam Deck and MSI Claw.
+
+- Starts straight into Steam Gaming Mode, with the desktop one tap away
+- Kernels built for handheld CPUs
+- A snapshot before every update, with one-click rollback
+- Still being tested, so back up your device first
 
 ## Download the ISO
 
