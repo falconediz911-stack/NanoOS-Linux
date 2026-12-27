@@ -11,10 +11,10 @@
 NanoOS is a Linux operating system built on Arch Linux. Arch gives you the newest software and a rolling update model; NanoOS adds everything that normally takes hours of setup, already done for you:
 
 - **Its own kernels**, tuned for low latency and built for your CPU, with the installer picking the right one.
-- **Gaming out of the box**: Steam, Proton, Gamescope and Game Mode come installed.
+- **Gaming out of the box** (Gaming and Handheld editions): Steam, Proton, Gamescope and Game Mode come installed.
 - **The NanoOS apps**, written in Rust: Welcome, Control Center, Kernel Manager and Game Mode.
 - **Its own package repo, NanoRepo**, where every package is signed.
-- **Secure Boot and disk encryption** that work from the installer, with no extra setup.
+- **Secure Boot and disk encryption** that work from the installer: signed kernels, and encryption with one switch.
 
 You install it from a live USB with a graphical installer, then keep it current with one `pacman -Syu`.
 
